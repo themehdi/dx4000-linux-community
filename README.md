@@ -15,6 +15,16 @@ Pre-release documentation only. No installable package or supported release is a
 - Resilient Boot & RAID Recovery: boot with a supported degraded array, avoid unnecessary boot dependencies on data arrays, and provide safe recovery access.
 - Basic hardware support, subject to compatibility and upstream license review.
 
+## Resilient Boot & RAID Recovery
+
+A core Community feature, not a Pro-only option.
+
+On a DX4000 development system running Debian 13, boot was verified with a healthy RAID1 system array and a degraded RAID5 data array (three of four members). Boot completed in 35.592 seconds, with the data volume mounted read-write and SSH and Samba available.
+
+The tested configuration used a 30-second systemd fallback timer for the standard mdadm last-resort service and a 60-second device timeout. The Community installer will generalize this configuration without hard-coded array UUIDs or device names.
+
+The installer implementation and broader missing-disk, rebuild and unavailable-array scenarios still require validation. No forced assembly or destructive recovery is permitted.
+
 ## Documentation
 
 - [Installation](docs/INSTALLATION.md)
