@@ -23,7 +23,11 @@ Pre-release documentation only. No installable package or supported release is a
 - [Roadmap](ROADMAP.md)
 - [Security](SECURITY.md)
 
-A separate Pro edition is planned for advanced hardware management, monitoring and automation. No commercial release or purchase option is available yet.
+## DX4000 Linux Pro — Coming Soon
+
+A separate professional edition is planned, with advanced drive LED and LCD controls, intelligent fan management, advanced monitoring and notifications, and backup automation.
+
+These features are planned, not released. Pricing and availability will be announced after validation.
 
 ## Safety
 
